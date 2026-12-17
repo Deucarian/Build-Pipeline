@@ -197,8 +197,8 @@ namespace Deucarian.BuildPipeline
             }
 
             int decision = EditorUtility.DisplayDialogComplex(
-                "Deucarian Build Pipeline",
-                "'" + entry.Label + "' is managed by the Deucarian Build Pipeline.\n\n"
+                "KernKit Build Pipeline",
+                "'" + entry.Label + "' is managed by the KernKit Build Pipeline.\n\n"
                 + "Unity's selected output and Build or Build And Run action will be "
                 + "preserved. Project validation, build preparation, manifest generation, "
                 + "and artifact checks will also run.",
@@ -229,7 +229,7 @@ namespace Deucarian.BuildPipeline
             }
 
             if (EditorUtility.DisplayDialog(
-                    "Deucarian Build Blocked",
+                    "KernKit Build Blocked",
                     fullMessage,
                     "Open Pipeline Manager",
                     "Cancel"))
