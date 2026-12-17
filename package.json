@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.build-pipeline",
   "version": "0.6.5",
-  "displayName": "Deucarian Build Pipeline",
-  "description": "Editor-only Build Profile policies, validation, Newtonsoft contract preservation, artifact manifests, and CI entry points for Deucarian Unity projects.",
+  "displayName": "KernKit Build Pipeline",
+  "description": "Editor-only Build Profile policies, validation, Newtonsoft contract preservation, artifact manifests, and CI entry points for Unity projects using KernKits.",
   "unity": "6000.0",
   "keywords": [
     "build",

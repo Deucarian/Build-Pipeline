@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.build-pipeline",
-  "displayName": "Deucarian Build Pipeline",
+  "displayName": "KernKit Build Pipeline",
   "samplePolicy": "tool",
   "ownedCapabilities": [
     "aot-stripping-safety",
